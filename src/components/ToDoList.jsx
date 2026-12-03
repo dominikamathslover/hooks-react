@@ -49,14 +49,19 @@ export default function ToDoList() {
           <ol>
             {taskList.map((item, index) => (
               <li key={index}>
-                {item}{" "}
-                <button
-                  className="btn btn-to-do-list"
-                  onClick={() => deleteTask(index)}
-                  type="button"
-                >
-                  <TiDelete />
-                </button>
+                <div className="to-do-list">
+                  {item}{" "}
+                  <button
+                    className="btn btn-to-do-list"
+                    onClick={() => deleteTask(index)}
+                    type="button"
+                  >
+                    <div className="btn-delete">
+                      {" "}
+                      <TiDelete />
+                    </div>
+                  </button>
+                </div>
               </li>
             ))}
           </ol>

@@ -3,6 +3,10 @@ body {
   margin: 0;
 }
 
+* {
+  box-sizing: border-box;
+}
+
 nav {
   padding: 0.5em;
   display: flex;
@@ -24,4 +28,8 @@ main {
   margin: auto;
   max-width: 800px;
   padding: 2rem;
+}
+
+.active {
+  color: gray;
 }

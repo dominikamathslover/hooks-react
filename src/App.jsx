@@ -6,6 +6,7 @@ import Timer from "./components/Timer";
 import Calculator from "./components/Calculator";
 import Greeting from "./components/Greeting";
 import ToDoList from "./components/ToDoList";
+import Login from "./components/Login";
 
 function App() {
   return (
@@ -17,6 +18,7 @@ function App() {
           <Route path="/calculator" element={<Calculator />} />
           <Route path="/greeting" element={<Greeting />} />
           <Route path="/to-do-list" element={<ToDoList />} />
+          <Route path="/log-form" element={<Login />} />
           <Route path="/next" />
         </Route>
       </Routes>

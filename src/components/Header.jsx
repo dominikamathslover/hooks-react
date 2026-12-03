@@ -5,6 +5,7 @@ import { GiNextButton } from "react-icons/gi";
 import { FaCalculator } from "react-icons/fa";
 import { LuMessageSquareText } from "react-icons/lu";
 import { FaClipboardList } from "react-icons/fa";
+import { FaUserCircle } from "react-icons/fa";
 
 export default function Header() {
   return (
@@ -24,6 +25,9 @@ export default function Header() {
         </NavLink>
         <NavLink className="nav-link" to="/greeting">
           <LuMessageSquareText />
+        </NavLink>
+        <NavLink className="nav-link" to="/log-form">
+          <FaUserCircle />
         </NavLink>
         <NavLink className="nav-link" to="/next">
           <GiNextButton />
