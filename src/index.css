@@ -1,0 +1,41 @@
+.btn {
+  width: 33%;
+  padding: 0.5em;
+  background-color: rgb(31, 29, 29);
+  color: white;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.counter-btns-container {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.counter-btn:hover {
+  cursor: pointer;
+}
+
+.counter-btn:disabled {
+  background-color: grey;
+  cursor: default;
+}
+
+.btn-greeting {
+  display: block;
+  margin: 1em auto;
+}
+
+.greeting-input-container {
+  text-align: center;
+}
+
+.input-text {
+  margin: 0 1em;
+  padding: 0.3em 0.5em;
+}
+
+.btn-to-do-list {
+  width: auto;
+  display: inline;
+}

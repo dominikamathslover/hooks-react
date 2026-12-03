@@ -1,0 +1,27 @@
+import "./App.css";
+import { Route, Routes } from "react-router";
+import Layout from "./components/Layout";
+import Home from "./components/Home";
+import Timer from "./components/Timer";
+import Calculator from "./components/Calculator";
+import Greeting from "./components/Greeting";
+import ToDoList from "./components/ToDoList";
+
+function App() {
+  return (
+    <>
+      <Routes>
+        <Route element={<Layout />}>
+          <Route path="/" element={<Home />} />
+          <Route path="/setInterval" element={<Timer />} />
+          <Route path="/calculator" element={<Calculator />} />
+          <Route path="/greeting" element={<Greeting />} />
+          <Route path="/to-do-list" element={<ToDoList />} />
+          <Route path="/next" />
+        </Route>
+      </Routes>
+    </>
+  );
+}
+
+export default App;
