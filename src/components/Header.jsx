@@ -6,13 +6,22 @@ import { FaCalculator } from "react-icons/fa";
 import { LuMessageSquareText } from "react-icons/lu";
 import { FaClipboardList } from "react-icons/fa";
 import { FaUserCircle } from "react-icons/fa";
+import { RiSortNumberAsc } from "react-icons/ri";
+import { useContext } from "react";
+import { ThemeContext } from "./mode/ThemeContext";
+import { IoInvertMode } from "react-icons/io5";
 
 export default function Header() {
+  const { toggleTheme } = useContext(ThemeContext);
+
   return (
     <header>
       <nav>
         <NavLink className="nav-link" to="/">
           <FaHome />
+        </NavLink>
+        <NavLink className="nav-link" to="/number">
+          <RiSortNumberAsc />
         </NavLink>
         <NavLink className="nav-link" to="/setInterval">
           <IoTimer />
@@ -32,6 +41,14 @@ export default function Header() {
         <NavLink className="nav-link" to="/next">
           <GiNextButton />
         </NavLink>
+        <button
+          className="nav-link nav-btn"
+          type="button"
+          onClick={toggleTheme}
+          aria-label="change mode"
+        >
+          <IoInvertMode />
+        </button>
       </nav>
     </header>
   );
