@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-export default function Calculator() {
+export default function Counter() {
   const [count, setCount] = useState(0);
   const isCountZero = count === 0;
 
@@ -18,7 +18,6 @@ export default function Calculator() {
 
   return (
     <main>
-      <h1>Calculator</h1>
       <section>
         <p>Counter {count}</p>
         <div className="counter-btns-container">

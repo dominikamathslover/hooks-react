@@ -1,8 +1,8 @@
 .btn {
   width: 33%;
   padding: 0.5em;
-  background-color: rgb(31, 29, 29);
-  color: white;
+  background-color: var(--btn-bg);
+  color: var(--btn-text);
   font-weight: 600;
   text-transform: uppercase;
 }
@@ -38,8 +38,9 @@
 .btn-to-do-list {
   width: auto;
   display: inline;
-  color: black;
-  background-color: white;
+  color: inherit;
+  border: none;
+  background-color: inherit;
   font-size: 1.5rem;
   padding: 0;
 }

@@ -1,11 +1,15 @@
 :root {
   --bg: white;
   --text: black;
+  --btn-bg: rgb(31, 29, 29);
+  --btn-text: white;
 }
 
 [data-theme="dark"] {
   --bg: #222;
   --text: white;
+  --btn-bg: white;
+  --btn-text: black;
 }
 
 body {
